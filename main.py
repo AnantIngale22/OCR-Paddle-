@@ -1,5 +1,5 @@
 from fastapi import FastAPI, UploadFile, File, HTTPException
-from document_process import DocumentProcessor
+from text_extractor import TextExtractor
 import tempfile
 import os
 from pathlib import Path
@@ -7,7 +7,7 @@ from pathlib import Path
 app = FastAPI(title="OCR Document Processor", version="1.0.0")
 
 # Initialize the document processor
-processor = DocumentProcessor()
+processor = TextExtractor()
 
 @app.get("/")
 async def root():
