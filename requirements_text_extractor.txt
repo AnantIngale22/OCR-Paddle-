@@ -1,0 +1,15 @@
+# Text Extractor Dependencies
+
+# PDF Processing
+PyPDF2>=3.0.0
+PyMuPDF>=1.23.0
+
+# Word Document Processing  
+python-docx>=0.8.11
+
+# HTML Processing
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Optional: Advanced text processing
+chardet>=5.0.0  # For encoding detection

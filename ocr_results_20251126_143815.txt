@@ -1,0 +1,932 @@
+================================================================================
+OCR DOCUMENT PROCESSING RESULTS
+================================================================================
+Processing Date: 2025-11-26 14:38:15
+Total Documents Processed: 27
+================================================================================
+
+DOCUMENT 1: Test_9.png
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:35:54
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: GKKPM2782P ✅ Verified
+  Name: MOHAMMED SABIRY
+  Father's Name: YOUSUFF
+  Date of Birth: 09/08/2000
+
+RAW OCR TEXT:
+----------------------------------------
+INCOME TAXDEPARTMENT
+GOVT.OFINDIA
+Permanent Account Number Card
+GKKPM2782P
+T/Name
+MOHAMMED SABIRY
+fy T /Father's Name
+YOUSUFF
+03122020
+Date of Birth
+09/08/2000
+nr/Signature
+================================================================================
+
+DOCUMENT 2: Test_8.png
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:35:58
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: GCUPR6603G ✅ Verified
+  Name: RAVALYASHDEEP
+  Father's Name: BHIKHABHAI RAVAL
+  Date of Birth: 28/01/2003
+
+RAW OCR TEXT:
+----------------------------------------
+3
+HR
+INCOME TAXDEPARTMENT
+GOVT.OFINDIA
+Permanent Account Number Card
+GCUPR6603G
+71/Name
+RAVALYASHDEEP
+fT/Father's Name
+BHIKHABHAI RAVAL
+Blyvu
+Date of Birth
+28/01/2003
+/Signature
+================================================================================
+
+DOCUMENT 3: Test_10.png
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:36:05
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type A - Old Long Card
+  Aadhaar Number: 4008 8355 4860
+  Name: Anmol Singh
+  Date of Birth: 23/11/2005
+  Gender: Male
+  Address: C/O Baljeet Singh, A-216, Rajiv gali no-2, mandawali fazalpur, Mandawali Fazalpur,, PO: Shakarpur, DIST: East Delhi,, Delhi - 110092, Aadhaar is proof of identity, not of citizenship, or date of birth. It should be used with verification (online, authentication, or scanning of QR code/offline XML).
+  Address Components:
+    - House Building: A-216
+    - Street Area: Rajiv gali no-2
+    - Post Office: Shakarpur, DIST: East Delhi,
+    - Country: India
+
+RAW OCR TEXT:
+----------------------------------------
+HT
+3TETR,
+96
+Entities seeking Aadhaar are obligated to seek consent.
+Unique Identification Authority of India
+qdll:
+C/O aafg, -216, a dl -2, sdel
+Anmol Singh
+f^f/DOB: 23/11/2005
+-110092
+yR9/MALE
+Address:
+ C/O Baljeet Singh, A-216, Rajiv gali no-2
+mandawali fazalpur, Mandawali Fazalpur,
+PO: Shakarpur, DIST: East Delhi,
+Delhi - 110092
+Aadhaar is proof of identity, not of citizenship
+or date of birth. It should be used with verification (online
+authentication, or scanning of QR code/offline XML).
+4
+... [TEXT TRUNCATED]
+================================================================================
+
+DOCUMENT 4: Test_2.png
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:36:13
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type A - Old Long Card
+  Aadhaar Number: 637076144044
+  Name: Akansha Mishra
+  Date of Birth: 19/12/2004
+  Gender: Female
+  Address: D/O Sanjay Mishra,H-112,GALI NO.8, NEAR NEW GURUDWARA,RAJNAGAR, PART 2 PALAM COLONY,DIST:South West, "Delhi,, Delhi-110077, Aadhaar is proof of identity, not of citizenship, or date of birth.It should be used with verification (online, authentication, or scanning of QR code/offline XML).
+  Address Components:
+    - House Building: H-112
+    - Street Area: GALI NO.8
+    - Landmark: NEAR NEW GURUDWARA
+    - Country: India
+
+RAW OCR TEXT:
+----------------------------------------
+Government of India
+Unique Identification Authority of tndia
+AADHAAR
+D/99.
+Akansha Mishra
+f/DOB19/12/2004
+-110077
+/FEMALE
+Address:
+D/O Sanjay Mishra,H-112,GALI NO.8
+NEAR NEW GURUDWARA,RAJNAGAR
+PART 2 PALAM COLONY,DIST:South West
+"Delhi,
+Delhi-110077
+Aadhaar is proof of identity, not of citizenship
+or date of birth.It should be used with verification (online
+authentication, or scanning of QR code/offline XML).
+637076144044
+637076144044
+VID9128839885877098
+3
+1947
+ www.uidai.gov.in
+================================================================================
+
+DOCUMENT 5: Test_1.png
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:36:16
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type B - New Small Card
+  Aadhaar Number: 918300746619
+  Name: Prakash Ranjan
+  Date of Birth: 05/07/1994
+  Gender: Male
+
+RAW OCR TEXT:
+----------------------------------------
+HRAR
+GOVERNMENTOFINDIA
+Prakash Ranjan
+/D0B:05/07/1994
+T/MALE
+918300746619
+Ad
+================================================================================
+
+DOCUMENT 6: Test_5.png
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:36:19
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type B - New Small Card
+  Aadhaar Number: 625736000761
+  Name: Upasana
+  Date of Birth: 10/10/1998
+  Gender: Female
+
+RAW OCR TEXT:
+----------------------------------------
+GOVERNMENT OF INDIA
+34R
+Upasana
+/D0B10/10/1998
+4/FEMALE
+Mobile No:9034290291
+625736000761
+VID:9114112277986068
+qRT
+================================================================================
+
+DOCUMENT 7: Test_6.png
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:36:22
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: BTPPT6035D ✅ Verified
+  Name: UPASANA TANWAR
+  Father's Name: NASHIB SINGH
+  Date of Birth: 10/10/1998
+
+RAW OCR TEXT:
+----------------------------------------
+faHrsT
+HR
+INCOME TAXDEPARTMENT
+GOVT.OF INDIA
+Permanent Account Number Card
+BTPPT6035D
+/Name
+UPASANA TANWAR
+f r/Fathers Name
+NASHIB SINGH
+10092019
+usasona
+Date of Birth
+10/10/1998
+Earer/Signature
+Ad
+================================================================================
+
+DOCUMENT 8: Test_7.png
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:36:26
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: BYQPS3777P ✅ Verified
+  Name: SHRIKISHAN
+  Father's Name: NARAYAN RAM
+  Date of Birth: 04/06/1974
+
+RAW OCR TEXT:
+----------------------------------------
+faHTST
+INCOME TAXDEPARTMENT
+GOVT.OF INDIA
+Permanent Account Number Card
+BYQPS3777P
+14/Name
+SHRIKISHAN
+fr/Father's Name
+NARAYAN RAM
+ at ar /Date of Birth
+shukesh
+04/06/1974
+/Signature
+================================================================================
+
+DOCUMENT 9: sample_aadhaar_8.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:36:29
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type B - New Small Card
+  Aadhaar Number: 985975243899
+  Name: Baliram Nago Bhoir
+  Date of Birth: 04/06/1948
+  Gender: Male
+
+RAW OCR TEXT:
+----------------------------------------
+HR HRR
+Government of India
+DownloadDate:23/102020
+Baliram Nago Bhoir
+Date of Birth/D0B:04/06/1948
+IssueDate:20/102020
+Male/MALE
+985975243899
+VID:9197916109605179
+3R
+================================================================================
+
+DOCUMENT 10: sample_pan_5.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:36:34
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: CWUPN3337F ✅ Verified
+  Name: MO NAEEM
+  Father's Name: ABDUL SAMI
+  Date of Birth: 14/08/2000
+
+RAW OCR TEXT:
+----------------------------------------
+HR
+HRCOR
+INCOME TAXDEPARTMENT
+GOVT.OF INDIA
+Permanent Account Number Card
+CWUPN3337F
+/Name
+MO NAEEM
+f aT /Fathers Name
+ABDUL SAMI
+22102022
+Date of Birth
+NaeeM
+14/08/2000
+/Signature
+Shot onY11
+Vivo Al camera
+2023.06.0112:48
+================================================================================
+
+DOCUMENT 11: sample_pan_3.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:36:37
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: HCJPD1913B ✅ Verified
+  Name: MEENA DEVI
+  Father's Name: TEEKA RAM
+  Date of Birth: 01/01/1972
+
+RAW OCR TEXT:
+----------------------------------------
+HR
+INCOME TAXDEPARTMENT
+GOVT.OFINDIA
+e-Permanent Account Number Card
+HCJPD1913B
+/Name
+MEENA DEVI
+f T /Father's Name
+TEEKA RAM
+Date of Birth
+01/01/1972
+l/Signature
+================================================================================
+
+DOCUMENT 12: sample_pan_2.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:36:42
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: ELWPM8089J ✅ Verified
+  Name: RAHUL MISHRA
+  Father's Name: SATENDRA MISHRA
+  Date of Birth: 30/01/1997
+
+RAW OCR TEXT:
+----------------------------------------
+fAHTST
+3
+HRR
+INCOME TAXDEPARTMENT
+GOVT.OF INDIA
+Permanent Account Number Card
+ELWPM8089J
+/Name
+RAHUL MISHRA
+faTr/Father's Name
+SATENDRA MISHRA
+tishe
+1222228
+ t a/Date of Birth
+30/01/1997
+/Signature
+================================================================================
+
+DOCUMENT 13: sample_pan_1.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:36:46
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: NILPS5066N ✅ Verified
+  Name: ROHIT KUMAR SINGH
+  Father's Name: LAKHAN SINGH
+  Date of Birth: 01/01/2002
+
+RAW OCR TEXT:
+----------------------------------------
+HR
+INCOME TAXDEPARTMENT
+GOVT.OFINDIA
+Permanent Account Number Card
+NILPS5066N
+aT4/Name
+ROHIT KUMAR SINGH
+aT T /Father's Name
+LAKHAN SINGH
+ t ar/Date of Birth
+01/01/2002
+70999
+/Signature
+================================================================================
+
+DOCUMENT 14: sample_aadhaar_2.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:36:49
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type B - New Small Card
+  Aadhaar Number: 277392914532
+  Name: Tahzeen
+  Date of Birth: 05/06/1997
+  Gender: Male
+
+RAW OCR TEXT:
+----------------------------------------
+Government of India
+Download Date:07/10/2021
+Tahzeen
+Issue Date:28/02/2017
+f/DOB05/06/1997
+959/MALE
+277392914532
+VID9186048831988304
+HT
+3
+================================================================================
+
+DOCUMENT 15: sample_aadhaar_3.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:36:52
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type B - New Small Card
+  Aadhaar Number: 318622730848
+  Name: Ravi Chhabra
+  Date of Birth: 23/09/1984
+  Gender: Male
+
+RAW OCR TEXT:
+----------------------------------------
+HHRR
+Government of India
+3ITAR
+Ravi Chhabra
+/DB23/09/1984
+1862273084
+96/Male
+318622730848
+ART
+AT
+3TER
+================================================================================
+
+DOCUMENT 16: sample_aadhaar_1.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:36:55
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type B - New Small Card
+  Aadhaar Number: 362177308205
+  Name: Pankaj Khanna
+  Date of Birth: 06/09/2003
+  Gender: Male
+
+RAW OCR TEXT:
+----------------------------------------
+HRHRR
+Government of India
+Pankaj Khanna
+/D0B:06/09/2003
+54/MALE
+362177308205
+VID:9113052723337860
+AT
+3R
+================================================================================
+
+DOCUMENT 17: sample_aadhaar_4.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:36:58
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type B - New Small Card
+  Aadhaar Number: 319417630087
+  Name: GOVIND KUMAR
+  Date of Birth: 21/08/2002
+  Gender: Male
+
+RAW OCR TEXT:
+----------------------------------------
+Government of India
+GOVIND KUMAR
+/DOB21/08/2002
+319417630087
+954/Male
+319417630087
+ART
+3TER
+================================================================================
+
+DOCUMENT 18: sample_aadhaar_5.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:37:10
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type A - Old Long Card
+  Aadhaar Number: 354586581759
+  Name: Deepak Arya
+  Date of Birth: 03/04/1991
+  Gender: Male
+  Address: Mahesh Kumar,Zahidpur Alampur, Uttar Pradesh-243638
+  Address Components:
+    - Street Area: Zahidpur Alampur
+    - Country: India
+
+RAW OCR TEXT:
+----------------------------------------
+AADHAAR
+HRHR
+Government of India
+QRM
+Unique Identification Authority of India
+i/EnrolmentNo.0000/00111/38485
+INFORMATION
+To
+Aadhaar is a proof of identity, not of citizenship
+Deepak Arya
+Verify identity using Secure QR Code/Offline XML/Online
+Mahesh Kumar
+Authentication.
+Zahidpur Alampur
+Sahaswan
+This is electronically generated letter.
+Zahidpur Alampur
+Budaun Uttar Pradesh-243638
+8755635063
+3D3
+3mAadhaar App
+Aadhaar is valid throughout the country
+Aadhaar helps you avail various Government
+and 
+... [TEXT TRUNCATED]
+================================================================================
+
+DOCUMENT 19: sample_aadhaar_7.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:37:18
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type A - Old Long Card
+  Aadhaar Number: 61248729 8241
+  Name: Rameez Zaheer Kadiwala
+  Date of Birth: 12/07/2002
+  Gender: Male
+  Address: Mumbai PO:Jogeshwari West,, Andheri, District: Mumbai Suburban,, Maharashtra, PIN Code:400102,, 400102
+  Address Components:
+    - Village Town City: Mumbai PO:Jogeshwari West,
+    - Post Office: Jogeshwari West,
+    - District: Andheri, District: Mumbai Suburban,
+    - State: Maharashtra, PIN Code:400102,
+    - Pincode: 400102
+    - Country: India
+
+RAW OCR TEXT:
+----------------------------------------
+R 
+Government of India
+Unique Identification Authority of India
+a hi/Enrollment No.:2722/41021/31687
+To
+Rameez Zaheer Kadiwala
+C/O:Zaheer Kadiwala,
+402 Faizan Apartment CO.OP.HSG.
+226 S V Road, Above Syndicate Bank
+Jogeshwari West,
+VTC:Mumbai PO:Jogeshwari West,
+Sub District: Andheri, District: Mumbai Suburban,
+State:Maharashtra, PIN Code:400102,
+Mobile:7710804214
+KF631675976F1
+3 3 /Your Aadhaar No.
+61248729 8241
+3 3
+Government of India
+Rameez Zaheer Kadiwala
+/DOB12/07/2002
+y/Male
+612487298241
+3
+... [TEXT TRUNCATED]
+================================================================================
+
+DOCUMENT 20: sample_aadhaar_6.jpg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:37:31
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type A - Old Long Card
+  Name: Arsh Tarkar
+  Date of Birth: 16/05/2000
+  Gender: Male
+  Address: Enclave.Dhauli Piyau,Mathura,PO:, S/O Chandrapal Singh,3,Indraprasth, Mathura,Dist:Mathura,, Uttar Pradesh,281001, XXXXXXXX6406, XXXXXXXX6406, 1947, helpuidai.gov.in | www.uidai.gov.in
+  Address Components:
+    - Street Area: Mathura
+    - Village Town City: Mathura
+    - Post Office: Mathura
+    - District: Mathura
+    - State: Uttar Pradesh
+    - Pincode: 281001
+    - Country: India
+
+RAW OCR TEXT:
+----------------------------------------
+AADHAAR
+Government of India
+QR/M/
+H 
+Unique Identification Authority of India
+i/EnrolmentNoXXxx/Xxxxx/XxxXX
+INFORMATION
+To
+Aadhaar is a proof of identity,not of citizenship.
+3
+Arsh Tarkar
+Verify identity using Secure QR Code/Offline XML/Online
+Authentication
+Indraprasth Enclave
+3
+This is electronically generated letter.
+Dhauli Piyau
+VTC:Mathura
+PO:Mathura
+District:Mathura
+State:Uttar Pradesh
+PIN Code:281001
+D3
+mAadhaar App
+Aadhaar is valid throughout the country.
+Aadhaar helps you avail various 
+... [TEXT TRUNCATED]
+================================================================================
+
+DOCUMENT 21: sample_aadhaar_10.jpeg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:37:44
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type A - Old Long Card
+  Aadhaar Number: 654187161496
+  Name: Sonu Kumar
+  Date of Birth: 05/09/2002
+  Gender: Male
+  Address: PostJodhan Bigha. BelchhiPatna, Ahranwan.Patna,, Bihar-803110
+  Address Components:
+    - Street Area: Ahranwan.Patna
+    - Country: India
+
+RAW OCR TEXT:
+----------------------------------------
+nt of lndia
+AADHAAR
+Government of India
+QR/XM/
+46
+Unique Identification Authority of India
+/EnrolmentNo.0169/26041/43978
+INFORMATION
+Download Date:
+To
+Aadhaar is a proof of identitynot of citizenship
+Sonu Kumar
+Verify identity using Secure QR Code/Offline XML/Online
+S/O:Gore Lal Yadav
+Authentication.
+BolchhiPatna
+Village-AharawanPost-Jodhan Bigha
+This is electronically generated letter.
+1601/2021
+Ahranwan
+Jodhan Bigha
+Patna Bihar-803110
+7366062210
+3
+Issue Date:26/12/2020
+D3
+3mAadhaar App
+Aadhaar
+... [TEXT TRUNCATED]
+================================================================================
+
+DOCUMENT 22: sample_aadhaar_9.jpeg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: AADHAAR
+Processing Time: 2025-11-26 14:37:59
+
+EXTRACTED DETAILS:
+  Aadhaar Type: Type A - Old Long Card
+  Aadhaar Number: 65418716 1496
+  Name: Sonu Kumar
+  Date of Birth: 05/09/2002
+  Gender: Male
+  Address: PostJodhan Bigha. BelchhiPatna, Ahranwan.Patna,, Bihar-803110
+  Address Components:
+    - Street Area: Ahranwan.Patna
+    - Country: India
+
+RAW OCR TEXT:
+----------------------------------------
+tof lndia
+AADHAAR
+Ha
+Government of India
+QR/M/
+46
+Unique Identification Authority of India
+/EnrolmentNo.0169/26041/43978
+INFORMATION
+To
+Aadhaar is a proof of identity,not of citizenship
+Sonu Kumar
+Verify identity using Secure QR Code/Offline XML/Online
+S/O:Gore Lal Yadav
+Authentication
+BolchhiPatna
+Village-AharawanPost-Jodhan Bigha
+This is electronically generated letter.
+1601/2021
+Ahranwan
+Jodhan Bigha
+Patna Bihar-803110
+7366062210
+Issue Date:26/12/2020
+3D3
+3mAadhaar App
+Aadhaar is valid throug
+... [TEXT TRUNCATED]
+================================================================================
+
+DOCUMENT 23: temp pan2.jpeg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:38:03
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: HCJPD1913B ✅ Verified
+  Name: MEENA DEVI
+  Father's Name: TEEKA RAM
+  Date of Birth: 01/01/1972
+
+RAW OCR TEXT:
+----------------------------------------
+HR
+INCOME TAXDEPARTMENT
+GOVT.OFINDIA
+e-Permanent Account Number Card
+HCJPD1913B
+/Name
+MEENA DEVI
+f T /Father's Name
+TEEKA RAM
+Date of Birth
+01/01/1972
+l/Signature
+================================================================================
+
+DOCUMENT 24: _ (5).jpeg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:38:06
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: BGZPL4903P ✅ Verified
+  Name: BENGIA LOGUNG
+  Father's Name: BENGIA TAPANG
+  Date of Birth: 07/09/2003
+
+RAW OCR TEXT:
+----------------------------------------
+INCOME TAXDEPARTMENT
+GOVT.OF INDIA
+Permanent Account Number Card
+BGZPL4903P
+719/Name
+BENGIA LOGUNG
+fT/Father's Name
+BENGIA TAPANG
+ a
+Date of Birth
+07/09/2003
+&/Signature
+================================================================================
+
+DOCUMENT 25: Temp Pan0.jpeg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:38:09
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: HZLPD8973C ✅ Verified
+  Name: DEEPAKD
+  Father's Name: DESINGURAJA
+  Date of Birth: 26/05/2004
+
+RAW OCR TEXT:
+----------------------------------------
+3
+HRR
+INCOME TAX DEPARTMENT
+GOVT.OF INDIA
+Permanent Account Number Card
+HZLPD8973C
+4/Name
+DEEPAKD
+frT/Fathers Name
+DESINGURAJA
+14072022
+D.Dpak
+Date of Birth
+26/05/2004
+&R/Signature
+================================================================================
+
+DOCUMENT 26: temp pan1.jpeg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:38:12
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type A - New PAN Card
+  PAN Number: ELWPM8089J ✅ Verified
+  Name: RAHUL MISHRA
+  Father's Name: SATENDRA MISHRA
+  Date of Birth: 30/01/1997
+
+RAW OCR TEXT:
+----------------------------------------
+3
+HRROR
+INCOME TAXDEPARTMENT
+GOVT.OF INDIA
+Permanent Account Number Card
+ELWPM8089J
+/Name
+RAHUL MISHRA
+faT/Father's Name
+SATENDRA MISHRA
+Wishy
+a/Date of Birth
+30/01/1997
+/Signature
+================================================================================
+
+DOCUMENT 27: _ (4).jpeg
+------------------------------------------------------------
+File Type: IMAGE
+Document Type: PAN
+Processing Time: 2025-11-26 14:38:15
+
+EXTRACTED DETAILS:
+  PAN Card Type: Type B - Old PAN Card
+  PAN Number: AYOPR0194C ✅ Verified
+  Name: BRILLIANT RAJAN
+  Father's Name: RAJAN
+  Date of Birth: 12/01/1981
+
+RAW OCR TEXT:
+----------------------------------------
+3
+HR
+GOVT.OF INDIA
+INCOME TAXDEPARTMENT
+BRILLIANT RAJAN
+RAJAN
+12/01/1981
+Permanent Account Number
+AYOPR0194C
+1420
+Signature
+================================================================================
+
+SUMMARY
+----------------------------------------
+PAN: 13 document(s)
+AADHAAR: 14 document(s)
+
+Results saved to: ocr_results_20251126_143815.txt

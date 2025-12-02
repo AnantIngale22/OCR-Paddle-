@@ -1,0 +1,10 @@
+paddleocr
+opencv-python
+pytesseract
+pillow>=10.1.0
+pymupdf
+fastapi
+sqlalchemy
+boto3
+numpy
+uvicorn
