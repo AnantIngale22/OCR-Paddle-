@@ -32,15 +32,25 @@ async def process_document(file: UploadFile = File(...)):
         # Process the document
         if suffix.lower() in ['.png', '.jpg', '.jpeg']:
             result = processor.process_image(tmp_path)
+            return {
+                "filename": file.filename,
+                "document_type": result.get("document_type"),
+                "extracted_details": result.get("details"),
+                "status": "success"
+            }
+        elif suffix.lower() == '.pdf':
+            result = processor.process_file(tmp_path)
+            if not result:
+                raise HTTPException(status_code=400, detail="Could not extract text from PDF")
+            return {
+                "filename": file.filename,
+                "file_type": result.get("file_type"),
+                "cleaned_text": result.get("cleaned_text"),
+                "metadata": result.get("metadata"),
+                "status": "success"
+            }
         else:
-            raise HTTPException(status_code=400, detail="PDF processing not implemented in this version")
-        
-        return {
-            "filename": file.filename,
-            "document_type": result.get("document_type"),
-            "extracted_details": result.get("details"),
-            "status": "success"
-        }
+            raise HTTPException(status_code=400, detail="Unsupported file type")
     
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Processing error: {str(e)}")
