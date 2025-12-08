@@ -193,13 +193,24 @@ class TextExtractor:
         """Clean extracted text"""
         if not text:
             return ""
-            
-        # Remove excessive whitespace
-        text = re.sub(r'\n\s*\n', '\n\n', text)
-        text = re.sub(r' +', ' ', text)
         
         # Remove control characters
         text = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x84\x86-\x9f]', '', text)
+        
+        # Normalize line breaks - remove single line breaks within paragraphs
+        text = re.sub(r'(?<!\n)\n(?!\n)', ' ', text)
+        
+        # Reduce multiple line breaks to double line breaks
+        text = re.sub(r'\n{3,}', '\n\n', text)
+        
+        # Remove multiple spaces
+        text = re.sub(r' {2,}', ' ', text)
+        
+        # Remove spaces before punctuation
+        text = re.sub(r'\s+([.,;:!?])', r'\1', text)
+        
+        # Clean up spacing around line breaks
+        text = re.sub(r' *\n *', '\n', text)
         
         return text.strip()
     
