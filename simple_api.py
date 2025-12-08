@@ -82,7 +82,7 @@ async def extract_text(file: UploadFile = File(...)):
         return {
             "filename": file.filename,
             "file_type": result.get("file_type"),
-            "raw_text": result.get("raw_text"),
+            # "raw_text": result.get("raw_text"),
             "cleaned_text": result.get("cleaned_text"),
             "metadata": result.get("metadata"),
             "status": "success"
